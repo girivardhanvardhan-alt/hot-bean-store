@@ -1,0 +1,163 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated coffee lover profile with roast preferences (no PII stored in Firestore).",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Display name shown in greeting",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "preferredRoast": {
+          "type": "string",
+          "description": "Preferred roast profile",
+          "enum": ["Light", "Light-Medium", "Medium", "Medium-Dark"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of profile creation"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last update"
+        }
+      },
+      "required": ["uid", "displayName", "preferredRoast", "createdAt", "updatedAt"]
+    },
+    "BrewRecipe": {
+      "title": "BrewRecipe",
+      "description": "User-saved home extraction recipe from the Brew Ratio Calculator.",
+      "type": "object",
+      "properties": {
+        "recipeId": {
+          "type": "string",
+          "description": "Unique recipe ID",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "methodId": {
+          "type": "string",
+          "description": "Brew method key",
+          "enum": ["v60", "chemex", "aeropress", "french-press", "espresso"]
+        },
+        "methodName": {
+          "type": "string",
+          "description": "Human-readable brewer label",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "doseGrams": {
+          "type": "number",
+          "description": "Coffee dose in grams (10-100)"
+        },
+        "waterMl": {
+          "type": "number",
+          "description": "Total water volume in milliliters (20-1500)"
+        },
+        "tempCelsius": {
+          "type": "number",
+          "description": "Brew water temperature in Celsius (80-100)"
+        },
+        "notes": {
+          "type": "string",
+          "description": "Optional tasting or grind note",
+          "maxLength": 200
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of recipe creation"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last update"
+        }
+      },
+      "required": [
+        "recipeId",
+        "ownerId",
+        "methodId",
+        "methodName",
+        "doseGrams",
+        "waterMl",
+        "tempCelsius",
+        "notes",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "FavoriteProduct": {
+      "title": "FavoriteProduct",
+      "description": "Bookmarked cafe beverage or whole-bean micro-lot.",
+      "type": "object",
+      "properties": {
+        "productId": {
+          "type": "string",
+          "description": "Catalog product identifier",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerId": {
+          "type": "string",
+          "description": "Owner Firebase Auth UID",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "productName": {
+          "type": "string",
+          "description": "Catalog product title",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "kind": {
+          "type": "string",
+          "description": "Offering category kind",
+          "enum": ["brew", "bean"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of bookmark"
+        }
+      },
+      "required": ["productId", "ownerId", "productName", "kind", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Root user profile document for coffee roast preferences."
+    },
+    "/users/{userId}/brewRecipes/{recipeId}": {
+      "schema": { "$ref": "#/entities/BrewRecipe" },
+      "description": "Subcollection of saved extraction recipes belonging to the user."
+    },
+    "/users/{userId}/favorites/{productId}": {
+      "schema": { "$ref": "#/entities/FavoriteProduct" },
+      "description": "Subcollection of favorite menu items and micro-lots."
+    }
+  }
+}

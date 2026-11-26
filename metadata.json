@@ -1,0 +1,8 @@
+{
+  "name": "Groundwork Coffee",
+  "description": "Boutique artisanal coffee roastery, daily pour-over bar, and single-origin micro-lot ordering experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

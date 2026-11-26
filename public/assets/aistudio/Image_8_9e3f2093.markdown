@@ -1,0 +1,230 @@
+---
+name: Artisanal Cafe Sanctuary
+colors:
+  surface: '#fcf9f8'
+  surface-dim: '#dcd9d9'
+  surface-bright: '#fcf9f8'
+  surface-container-lowest: '#ffffff'
+  surface-container-low: '#f6f3f2'
+  surface-container: '#f0eded'
+  surface-container-high: '#eae7e7'
+  surface-container-highest: '#e5e2e1'
+  on-surface: '#1b1b1b'
+  on-surface-variant: '#504442'
+  inverse-surface: '#313030'
+  inverse-on-surface: '#f3f0ef'
+  outline: '#827472'
+  outline-variant: '#d3c3c0'
+  surface-tint: '#745853'
+  primary: '#271310'
+  on-primary: '#ffffff'
+  primary-container: '#3e2723'
+  on-primary-container: '#ae8d87'
+  inverse-primary: '#e3beb8'
+  secondary: '#815600'
+  on-secondary: '#ffffff'
+  secondary-container: '#ffc165'
+  on-secondary-container: '#764e00'
+  tertiary: '#1e180c'
+  on-tertiary: '#ffffff'
+  tertiary-container: '#342c1f'
+  on-tertiary-container: '#9f9382'
+  error: '#ba1a1a'
+  on-error: '#ffffff'
+  error-container: '#ffdad6'
+  on-error-container: '#93000a'
+  primary-fixed: '#ffdad4'
+  primary-fixed-dim: '#e3beb8'
+  on-primary-fixed: '#2b1613'
+  on-primary-fixed-variant: '#5b403c'
+  secondary-fixed: '#ffddb2'
+  secondary-fixed-dim: '#f8bc60'
+  on-secondary-fixed: '#291800'
+  on-secondary-fixed-variant: '#624000'
+  tertiary-fixed: '#efe0cd'
+  tertiary-fixed-dim: '#d2c4b2'
+  on-tertiary-fixed: '#221a0f'
+  on-tertiary-fixed-variant: '#4f4538'
+  background: '#fcf9f8'
+  on-background: '#1b1b1b'
+  surface-variant: '#e5e2e1'
+typography:
+  display-lg:
+    fontFamily: Playfair Display
+    fontSize: 48px
+    fontWeight: '600'
+    lineHeight: 56px
+    letterSpacing: -0.02em
+  display-lg-mobile:
+    fontFamily: Playfair Display
+    fontSize: 36px
+    fontWeight: '600'
+    lineHeight: 44px
+    letterSpacing: -0.01em
+  headline-lg:
+    fontFamily: Playfair Display
+    fontSize: 32px
+    fontWeight: '600'
+    lineHeight: 40px
+    letterSpacing: -0.01em
+  headline-md:
+    fontFamily: Playfair Display
+    fontSize: 24px
+    fontWeight: '500'
+    lineHeight: 32px
+    letterSpacing: 0em
+  headline-sm:
+    fontFamily: Playfair Display
+    fontSize: 20px
+    fontWeight: '500'
+    lineHeight: 28px
+    letterSpacing: 0em
+  title-md:
+    fontFamily: Inter
+    fontSize: 16px
+    fontWeight: '600'
+    lineHeight: 24px
+    letterSpacing: 0.01em
+  body-lg:
+    fontFamily: Inter
+    fontSize: 16px
+    fontWeight: '400'
+    lineHeight: 26px
+  body-md:
+    fontFamily: Inter
+    fontSize: 14px
+    fontWeight: '400'
+    lineHeight: 22px
+  body-sm:
+    fontFamily: Inter
+    fontSize: 12px
+    fontWeight: '400'
+    lineHeight: 18px
+  label-lg:
+    fontFamily: Inter
+    fontSize: 14px
+    fontWeight: '600'
+    lineHeight: 20px
+    letterSpacing: 0.02em
+  label-md:
+    fontFamily: Inter
+    fontSize: 12px
+    fontWeight: '500'
+    lineHeight: 16px
+    letterSpacing: 0.03em
+  label-sm:
+    fontFamily: Inter
+    fontSize: 10px
+    fontWeight: '600'
+    lineHeight: 14px
+    letterSpacing: 0.06em
+rounded:
+  sm: 0.5rem
+  DEFAULT: 1rem
+  md: 1.5rem
+  lg: 2rem
+  xl: 3rem
+  full: 9999px
+spacing:
+  gutter: 1rem
+  gutter-desktop: 1.5rem
+  margin: 1.25rem
+  margin-desktop: 2.5rem
+  space-xs: 0.25rem
+  space-sm: 0.5rem
+  space-md: 1rem
+  space-lg: 1.5rem
+  space-xl: 2.5rem
+---
+
+## Brand & Style
+
+The design system embodies the warmth, sensory indulgence, and tactile elegance of a boutique artisanal coffee roastery. It merges editorial luxury with inviting, everyday accessibility.
+
+### Personality & Values
+- **Warm & Tactile:** Rich, layered tones of roasted coffee beans, steamed milk, and unrefined sugars cultivate an inviting, serene environment.
+- **Editorial Craft:** High-contrast serif display typography speaks to curation, connoisseurship, and culinary art, while grounding technical details in utilitarian legibility.
+- **Sensory Refinement:** Interfaces prioritize breathing room, ambient illumination, and gentle physical cues rather than cold technical abstractions.
+
+### Design Movement: Warm Tactile Minimalism
+A bespoke fusion of warm editorial minimalism and tactile craftsmanship. Surfaces use soft ambient glow effects, delicate brass hairline borders, and deep layered cream surfaces rather than harsh dropshadows or cold flat planes.
+
+## Colors
+
+The palette draws directly from the roasting and brewing process: dark extraction, caramelizing sugars, and whipped foam.
+
+### Palette Architecture
+- **Primary (`#3E2723`):** Deep roasted espresso. Anchor for high-emphasis interactive states, brand iconography, and hero badges.
+- **Secondary (`#C8913A`):** Amber caramel gold. Used for metallic micro-borders, accent tags, ratings, and delicate focus highlights.
+- **Tertiary (`#F5E6D3`):** Warm steamed cream. Provides gentle container fills, badge backgrounds, and warm separators.
+- **Neutral (`#1C1C1C`):** Charcoal black. Ensures AAA contrast for high-priority typography, avoiding cold clinical blacks.
+- **Canvas (`#FAF6F0`):** Soft warm beige base canvas creating an organic paper/ceramic undertone.
+- **Surface (`#FFFDF9`):** Luminous surface cream providing elevated card planes against the canvas.
+
+## Typography
+
+The type scale combines the literary, timeless sophistication of `Playfair Display` with the crystal-clear readability of `Inter`.
+
+### Role Differentiation
+- **Headlines & Display:** `Playfair Display` drives narrative resonance, roast origins, sensory flavor tasting notes, and section headings. It communicates the deliberate hand of the roaster.
+- **Body & Numerics:** `Inter` handles operational ordering details, bean processing specs, grams/ratios, pricing, and functional navigation.
+- **Labels & Microcopy:** `Inter` set at medium and semibold weights with slight tracking expansion ensures effortless glanceability across compact mobile screens.
+
+## Layout & Spacing
+
+A mobile-first layout prioritizing one-handed thumb interaction while expanding gracefully into multi-column curations on larger canvases.
+
+### Grid & Canvas Structure
+- **Mobile (< 768px):** Single-column stacked cards and horizontal carousels with edge-to-edge overflow. Page margin is `1.25rem` (`margin`) with a bottom padding buffer of `5rem` to clear floating bottom navigation bars.
+- **Tablet (768px – 1024px):** 6-column fluid grid, `1.5rem` gutters, and `2rem` margins.
+- **Desktop (> 1024px):** 12-column grid constrained to a maximum content width of `1280px` with `gutter-desktop` (`1.5rem`) and `margin-desktop` (`2.5rem`).
+
+### Rhythm & Alignment
+Spacing favors generous vertical breathing room (`space-xl`) between distinct narrative sections (e.g., "Origin Stories" vs "Daily Brew Selection") paired with tight, structured nesting (`space-xs` to `space-sm`) inside product tiles and spec sheets.
+
+## Elevation & Depth
+
+Visual hierarchy uses warm atmospheric glow and physical layering instead of high-contrast cast shadows.
+
+### Atmospheric Tiers
+- **Tier 0 (Base Canvas):** `#FAF6F0`. The ground surface across which components sit.
+- **Tier 1 (Surface Cards):** `#FFFDF9` with a subtle composite shadow: `0 4px 20px -2px rgba(62, 39, 35, 0.05), 0 1px 3px 0 rgba(62, 39, 35, 0.03)` and a 1px border of `rgba(200, 145, 58, 0.15)`.
+- **Tier 2 (Elevated & Hovered States):** `#FFFDF9` lifted via `0 12px 32px -4px rgba(62, 39, 35, 0.08), 0 2px 6px 0 rgba(200, 145, 58, 0.06)` with a 1px border of `rgba(200, 145, 58, 0.3)`.
+- **Tier 3 (Floating Bars & Bottom Navigation):** Translucent `#FFFDF9` at 92% opacity, supported by `backdrop-filter: blur(16px)` and an ambient top border of `1px solid rgba(245, 230, 211, 0.8)`. Shadow: `0 -8px 24px -4px rgba(62, 39, 35, 0.06)`.
+
+## Shapes
+
+The geometry expresses softness, warmth, and organic fluidity.
+
+### Form Semantics
+- **Cards & Surfaces:** Rounded corners scaling between `1.25rem` (`rounded-2xl`) and `1.75rem` (`rounded-3xl`), mirroring handcrafted ceramic drinkware.
+- **Buttons, Badges & Chips:** Pure pill contours (`9999px`) provide ergonomic tap targets and tactile appeal.
+- **Inputs & Fields:** Generously rounded at `1rem` to preserve a friendly, accessible disposition.
+
+## Components
+
+### Buttons
+- **Primary:** Background `#3E2723`, text `#FFFDF9`, pill shape (`9999px`). Internal padding: `12px 24px`. Hover brings subtle scale (`1.02`) and a warm gold ambient shadow `0 6px 18px rgba(62, 39, 35, 0.2)`.
+- **Secondary / Brass:** Background `#FFFDF9`, border `1px solid #C8913A`, text `#3E2723`, pill shape. Hover shifts background to `#F5E6D3` at 40% opacity.
+- **Tertiary / Ghost:** Text `#3E2723`, no border, active state tinted with `#F5E6D3` at 60% opacity.
+
+### Chips & Badges
+- **Pill Badges:** Height `28px`, padding `0 12px`, typography `label-sm`. Roast Level or Origin badges use `#F5E6D3` background with `#3E2723` text.
+- **Active Filter Chips:** Background `#3E2723`, text `#FFFDF9`. Inactive chips use `#FFFDF9` with a hairline `1px solid rgba(62, 39, 35, 0.12)` border and `#1C1C1C` text.
+
+### Cards
+- **Product & Origin Cards:** Built on `#FFFDF9` with `1.5rem` radius. Includes a warm brass micro-border (`1px solid rgba(200, 145, 58, 0.18)`). Imagery features rounded top edges or full-bleed inset margins of `8px`. Tasting note tags sit in horizontal scroll clusters.
+
+### Input Fields
+- **Search & Quantity Selectors:** Background `#FAF6F0` (inset contrast) or `#FFFDF9`, border `1px solid rgba(62, 39, 35, 0.15)`, radius `1rem`. Active focus replaces border with `#C8913A` accompanied by an ambient ring: `0 0 0 3px rgba(200, 145, 58, 0.15)`. Typography uses `body-md` in `#1C1C1C`.
+
+### Selection Controls (Checkboxes & Radios)
+- **Checkboxes:** `20px` square with `6px` radius. Checked state fills `#3E2723` with a `#FFFDF9` checkmark icon.
+- **Radio Buttons:** Circular `20px`. Selected state displays an outer ring in `#C8913A` and a `#3E2723` filled core dot.
+
+### Lists
+- **Item Rows:** Separated by soft hairlines (`1px solid rgba(245, 230, 211, 0.9)`). Product lists feature thumbnail images with `12px` rounded corners, serif titles, and bold monospace or clean sans-serif weights for bean weights and prices.
+
+### Specialized Cafe Components
+- **Roast Intensity Gauge:** A segmented 5-dot or bar indicator tracking light to dark extraction, filled with `#C8913A` and `#3E2723`.
+- **Bottom Navigation Dock:** Floating pill bar centered on mobile devices, pinned `16px` above the home indicator, containing icon-plus-label targets illuminated by caramel amber accents when active.
