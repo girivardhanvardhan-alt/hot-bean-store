@@ -1,0 +1,12 @@
+export type Product = { id: string; name: string; category: string; price: number; image_url: string; description: string; featured: boolean; stock: number };
+export const initialProducts: Product[] = [
+  { id:"c91f11bb-5de6-4ad3-b282-aa0000000001", name:"Solstice Signet", category:"Rings", price:1899, image_url:"https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=700&q=85", description:"A polished sculptural signet with a confident silhouette.",featured:true,stock:20 },
+  { id:"c91f11bb-5de6-4ad3-b282-aa0000000002", name:"Orbit Chain", category:"Chains", price:2499, image_url:"https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700&q=85", description:"An easy everyday chain with effortless layering potential.",featured:true,stock:25 },
+  { id:"c91f11bb-5de6-4ad3-b282-aa0000000003", name:"Arc Cuff", category:"Bracelets", price:1699, image_url:"https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=700&q=85", description:"Refined open cuff for all-day styling.",featured:true,stock:16 },
+  { id:"c91f11bb-5de6-4ad3-b282-aa0000000004", name:"Nova Hoops", category:"Earrings", price:1299, image_url:"https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=700&q=85", description:"Clean hoops that work with every look.",featured:false,stock:24 },
+  { id:"c91f11bb-5de6-4ad3-b282-aa0000000005", name:"Duality Ring", category:"Rings", price:1599, image_url:"https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=700&q=85", description:"A statement ring with a modern dual-band profile.",featured:false,stock:18 },
+  { id:"c91f11bb-5de6-4ad3-b282-aa0000000006", name:"Milan Link", category:"Bracelets", price:2199, image_url:"https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=700&q=85", description:"Substantial links, minimal details and contemporary charm.",featured:false,stock:15 },
+  { id:"c91f11bb-5de6-4ad3-b282-aa0000000007", name:"Axis Pendant", category:"Chains", price:2799, image_url:"https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=700&q=85", description:"An understated pendant designed to move with you.",featured:false,stock:12 },
+  { id:"c91f11bb-5de6-4ad3-b282-aa0000000008", name:"Luna Studs", category:"Earrings", price:999, image_url:"https://images.unsplash.com/photo-1630019852942-f89202989a59?w=700&q=85", description:"Quiet shine with a striking finish.",featured:false,stock:28 }
+];
+export const currency=(n:number)=>"₹"+n.toLocaleString("en-IN");
